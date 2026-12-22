@@ -1,0 +1,164 @@
+[
+  {
+    "name": "QuizMind",
+    "repo": "Quizmind",
+    "category": "AI & ML",
+    "summary": "Study course PDFs with page references, take timed quizzes and review teacher feedback.",
+    "stack": "Python, Flask, Gemini, RAG",
+    "index": 0,
+    "detail": "I built a Flask workspace where students can ask questions about their course PDFs and check answers against the original pages. Teachers can edit quiz questions, run webcam-monitored exams and leave feedback on each attempt.",
+    "url": "https://github.com/Mandeepcoder389/Quizmind",
+    "live": "https://quizmind-chi.vercel.app/"
+  },
+  {
+    "name": "Moodify",
+    "repo": "Moodify",
+    "category": "AI & ML",
+    "summary": "A music recommender that uses facial expressions to suggest songs.",
+    "stack": "Python, Flask, OpenCV, DeepFace, NumPy, JavaScript",
+    "index": 1,
+    "detail": "Moodify uses OpenCV and DeepFace to analyze a facial expression and suggest songs for the predicted mood. I built a Flask interface that pairs a webcam capture with tracks from a local music library.",
+    "url": "https://github.com/Mandeepcoder389/Moodify"
+  },
+  {
+    "name": "Manu AI Assistant",
+    "repo": "Manu_ai_chatbot",
+    "category": "AI & ML",
+    "summary": "A personal assistant that answers questions and runs desktop tasks by voice.",
+    "stack": "Python, Flask, MySQL, SpeechRecognition, pyttsx3, JavaScript",
+    "index": 2,
+    "detail": "Manu takes typed or spoken commands, responds to questions, and automates desktop tasks. I paired speech recognition with text-to-speech so people can use the assistant without typing.",
+    "url": "https://github.com/Mandeepcoder389/Manu_ai_chatbot"
+  },
+  {
+    "name": "GestureDrive",
+    "repo": "vyrox",
+    "category": "AI & ML",
+    "summary": "A driving simulator that turns webcam hand gestures into steering, acceleration, and braking.",
+    "stack": "Python, OpenCV, NumPy, Flask",
+    "index": 3,
+    "detail": "GestureDrive uses a webcam to track hand movements in real time. I mapped gestures to steering, acceleration, and braking so you can control the simulated car without a keyboard or a physical wheel.",
+    "url": "https://github.com/Mandeepcoder389/vyrox"
+  },
+  {
+    "name": "ClearMail",
+    "repo": "clearmail",
+    "category": "AI & ML",
+    "summary": "Check an email for spam and explore the training data and test accuracy in a dashboard.",
+    "stack": "Python, Flask, scikit-learn, Pandas, CSS",
+    "index": 4,
+    "detail": "ClearMail converts email text into word counts and runs it through a Naive Bayes classifier. The dashboard shows how the data is distributed and how the model performed on a separate test set.",
+    "url": "https://github.com/Mandeepcoder389/clearmail"
+  },
+  {
+    "name": "SkyTrip",
+    "repo": "skytrip-Weather---Travel-Planner-Website",
+    "category": "Web apps",
+    "summary": "Explore destinations and check local weather forecasts while planning a trip.",
+    "stack": "HTML, CSS, JavaScript",
+    "index": 5,
+    "detail": "SkyTrip brings weather forecasts into trip planning. Visitors can browse destinations, check local weather, and prepare for a journey in one place.",
+    "url": "https://github.com/Mandeepcoder389/skytrip-Weather---Travel-Planner-Website"
+  },
+  {
+    "name": "Smart Property Investment Platform",
+    "repo": "smart-property-investment-platform",
+    "category": "Web apps",
+    "summary": "Compare property listings side by side and explore financing with a built-in calculator.",
+    "stack": "HTML, CSS, JavaScript",
+    "index": 6,
+    "detail": "I designed a property dashboard that takes visitors from listings to individual details, side-by-side comparisons, and a financial calculator.",
+    "url": "https://github.com/Mandeepcoder389/smart-property-investment-platform"
+  },
+  {
+    "name": "Water Quality Prediction",
+    "repo": "water-quality-prediction-",
+    "category": "AI & ML",
+    "summary": "A notebook for exploring water data and training a model to predict water quality.",
+    "stack": "Python, Jupyter Notebook, Machine learning",
+    "index": 7,
+    "detail": "I used a Python notebook to explore historical water quality measurements and train a prediction model. The repository includes the dataset, model, and application code.",
+    "url": "https://github.com/Mandeepcoder389/water-quality-prediction-"
+  },
+  {
+    "name": "Sunshine International School",
+    "repo": "-sunshine-international-school",
+    "category": "Websites",
+    "summary": "A school website for families to explore academic programs and contact the school.",
+    "stack": "HTML, CSS",
+    "index": 8,
+    "detail": "This school site uses a maroon, gold, and white palette. I organized the academic program, school introduction, and contact details into separate pages for families.",
+    "url": "https://github.com/Mandeepcoder389/-sunshine-international-school"
+  },
+  {
+    "name": "NourishWell",
+    "repo": "-Nourishwell---Personalised-Nutrition-Wellness-Website",
+    "category": "Websites",
+    "summary": "A nutritionist profile and service guide for personalized nutrition and wellness plans.",
+    "stack": "HTML, CSS",
+    "index": 9,
+    "detail": "I designed a wellness site where visitors can meet the nutritionist, browse personalized nutrition services, and find contact information.",
+    "url": "https://github.com/Mandeepcoder389/-Nourishwell---Personalised-Nutrition-Wellness-Website"
+  },
+  {
+    "name": "Student Management Dashboard",
+    "repo": "Student-Management-Dashboard",
+    "category": "Web apps",
+    "summary": "Create, edit, and review student records in a dashboard that saves changes in the browser.",
+    "stack": "JavaScript, HTML, CSS",
+    "index": 10,
+    "detail": "This browser-based dashboard lets staff add, edit, and remove student records. Local storage keeps entries available when they revisit the page in the same browser.",
+    "url": "https://github.com/Mandeepcoder389/Student-Management-Dashboard"
+  },
+  {
+    "name": "Fast Credit Solution",
+    "repo": "fast-credit-solution",
+    "category": "Websites",
+    "summary": "Explore loan options, check eligibility requirements and estimate monthly payments with an EMI calculator.",
+    "stack": "HTML, CSS, JavaScript",
+    "index": 11,
+    "detail": "I built a responsive site that brings loan options, eligibility information and a monthly payment calculator together. Visitors can explore the available services before contacting the team.",
+    "url": "https://github.com/Mandeepcoder389/fast-credit-solution",
+    "live": "https://fastcreditsolution.netlify.app/"
+  },
+  {
+    "name": "College Club Website",
+    "repo": "College-Club-Website",
+    "category": "Websites",
+    "summary": "Explore club events and photo galleries, meet the team, and apply to join.",
+    "stack": "HTML, Bootstrap, JavaScript, CSS",
+    "index": 12,
+    "detail": "The club site brings upcoming and past events, team profiles, a gallery, and a membership form together in a Bootstrap layout.",
+    "url": "https://github.com/Mandeepcoder389/College-Club-Website"
+  },
+  {
+    "name": "TaskMaster · To-Do List",
+    "repo": "To-Do-LIst-Web-App",
+    "category": "Web apps",
+    "summary": "Organize tasks by priority, set reminders, and see upcoming deadlines on a calendar.",
+    "stack": "JavaScript, HTML, CSS",
+    "index": 13,
+    "detail": "TaskMaster pairs a task list with a calendar, reminders, and color-coded priorities. I added a dark mode and a responsive layout for managing tasks on different screens.",
+    "url": "https://github.com/Mandeepcoder389/To-Do-LIst-Web-App"
+  },
+  {
+    "name": "LadifyX",
+    "repo": "Responsive-Landing-Page-for-a-Startup",
+    "category": "Websites",
+    "summary": "A project management demo with onboarding, team collaboration, and task tracking.",
+    "stack": "JavaScript, Node.js, Express, HTML, CSS",
+    "index": 14,
+    "detail": "I built a responsive landing page and project management demo. A lightweight Express backend supports the demo, with screens for account setup, tasks, and collaboration.",
+    "url": "https://github.com/Mandeepcoder389/Responsive-Landing-Page-for-a-Startup"
+  },
+  {
+    "name": "Personal Portfolio",
+    "repo": "personal-portfolio",
+    "category": "Websites",
+    "summary": "My earlier portfolio brings together my work, technical skills, and résumé.",
+    "stack": "CSS, HTML, JavaScript",
+    "index": 15,
+    "detail": "My earlier portfolio was a front-end project built in HTML, CSS, and JavaScript. It introduced my work through a responsive layout, profile photos, and links to my code.",
+    "url": "https://github.com/Mandeepcoder389/personal-portfolio"
+  }
+]

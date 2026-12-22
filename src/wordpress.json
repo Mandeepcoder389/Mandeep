@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Pixelora Studio",
+    "slug": "pixelora-studio",
+    "date": "15 Nov 2026",
+    "focus": "Online bookstore",
+    "summary": "A WordPress bookstore for readers exploring their next book.",
+    "detail": "I built Pixelora Studio as an online bookstore in WordPress. The project centers on how a reader discovers a title and decides what to read next.",
+    "subtitle": "Designing for readers",
+    "body": "A book cover makes a first impression, but a title and author help readers recognize the right edition. The design challenge is to keep those details legible when several books appear together.",
+    "goals": ["Give book covers room without losing the title and author.", "Use a consistent reading order across the catalog.", "Keep the shop comfortable to browse on smaller screens."]
+  },
+  {
+    "name": "LeafNest",
+    "slug": "leafnest",
+    "date": "09 Oct 2026",
+    "focus": "Indoor plant store",
+    "summary": "A responsive indoor plant store built around product photography.",
+    "detail": "I created LeafNest as a responsive WordPress store for indoor plants. The main design problem was presenting plants with very different shapes in one consistent catalog.",
+    "subtitle": "A shop for indoor plants",
+    "body": "Tall plants and compact plants need different amounts of space in a photo. A consistent frame helps shoppers compare them while still seeing the leaves and the shape of each plant.",
+    "goals": ["Give the plants visual priority over the surrounding interface.", "Balance product images with short, readable names.", "Keep the catalog easy to scan as the layout narrows."]
+  },
+  {
+    "name": "Wanderly",
+    "slug": "wanderly",
+    "date": "06 Oct 2026",
+    "focus": "Travel agency",
+    "summary": "A responsive WordPress site for exploring a travel agency’s destinations.",
+    "detail": "I developed Wanderly as a responsive travel agency website. I wanted visitors to get a feel for a destination and quickly find the information they need to plan a trip.",
+    "subtitle": "From inspiration to planning",
+    "body": "Travel photos can communicate a place faster than a paragraph. The challenge is pairing that first impression with concise details that help people decide where to go.",
+    "goals": ["Use destination images to introduce a place.", "Keep travel information easy to compare and revisit.", "Make the next step clear for visitors browsing on a phone."]
+  },
+  {
+    "name": "Nexus Futuristic Esports",
+    "slug": "nexus-esports",
+    "date": "01 Oct 2026",
+    "focus": "Esports and gaming",
+    "summary": "A gaming and esports website with a futuristic visual identity.",
+    "detail": "I built Nexus as a WordPress site for gaming and esports. The brief called for a futuristic look that would still make text and navigation easy to follow.",
+    "subtitle": "Giving gaming content a clear structure",
+    "body": "Game artwork often combines saturated colors, fine details and large lettering. A clear hierarchy helps readers recognize the headline and find their way through the site.",
+    "goals": ["Build a recognizable esports identity.", "Keep headlines distinct from detailed gaming visuals.", "Use spacing and contrast to guide attention."]
+  }
+]
